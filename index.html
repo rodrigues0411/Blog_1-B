@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu BlogTech</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>BlogTech 1B - CEEPA</h1>
+        <p>Por: Aline J Rodrigues</p>
+        <p>Vou compartilhar os contudos de programação</p>
+    </header>
+
+    <main>
+        <img src="pc.jpg"
+            alt="Fotografia em close-up de um monitor de computador exibindo um editor de código com tema escuro, mostrando linhas de programação estruturada em linguagem C.">
+
+        <div>
+            <h2>Meu prmeiro post</h2>
+            <p class="a utor">Por: Aline J Rodrigues</p>
+            <p>Bem vindo ao BlogTech!
+                Aqui você verá tudo que é cnstruido durante as aulas de programação.
+            </p>
+            <button> 😉 <span> 0 </span></button>
+        </div>
+
+    </main>
+    <footer>
+        <p>Por: Aline Rodrigues</p>
+    </footer>
+</body>
+<script>
+    const botoes = document.querySelectorAll("button");
+    botoes.forEach(function (botao) {
+        botao.addEventListener("click", botaoClicado);
+
+        function botaoClicado() {
+            console.log("fui clicado");
+            let texto = botao.querySelector("span");
+            texto.textContent++;
+        }
+    });
+</script>
+
+</html>
